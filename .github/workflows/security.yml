@@ -53,7 +53,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Dependency review
-        uses: actions/dependency-review-action@v4
+        uses: actions/dependency-review-action@v5
         with:
           # Fails the check only for high/critical findings by default.
           fail-on-severity: high
